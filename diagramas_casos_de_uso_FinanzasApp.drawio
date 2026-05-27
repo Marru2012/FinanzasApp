@@ -1,0 +1,204 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.1 Chrome/142.0.7444.265 Electron/39.8.0 Safari/537.36" version="29.6.1" pages="2">
+  <diagram id="casos-uso" name="Casos de uso">
+    <mxGraphModel dx="582" dy="423" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title-cu" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=22;fontStyle=1;align=center;" value="Diagrama de casos de uso - Sistema de Control de Finanzas" vertex="1">
+          <mxGeometry height="40" width="780" x="300" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="system" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#333333;strokeWidth=2;fontSize=16;fontStyle=1;verticalAlign=top;spacingTop=12;" value="Sistema de Control de Finanzas" vertex="1">
+          <mxGeometry height="720" width="920" x="252" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="actor-user" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=16;" value="Usuario" vertex="1">
+          <mxGeometry height="120" width="70" x="80" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-registrar" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#1ba1e2;strokeColor=#006EAF;fontSize=14;fontColor=#ffffff;" value="Registrarse" vertex="1">
+          <mxGeometry height="60" width="180" x="320" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-login" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#1ba1e2;strokeColor=#006EAF;fontSize=14;fontColor=#ffffff;" value="Iniciar sesión" vertex="1">
+          <mxGeometry height="60" width="180" x="325" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-logout" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#1ba1e2;strokeColor=#006EAF;fontSize=14;fontColor=#ffffff;" value="Cerrar sesión" vertex="1">
+          <mxGeometry height="60" width="180" x="320" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-historial" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#60a917;strokeColor=#2D7600;fontSize=14;fontColor=#ffffff;" value="Consultar historial de movimientos" vertex="1">
+          <mxGeometry height="70" width="240" x="600" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-agregar" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#60a917;strokeColor=#2D7600;fontSize=14;fontColor=#ffffff;" value="Agregar ingreso o gasto" vertex="1">
+          <mxGeometry height="70" width="240" x="600" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-editar" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#60a917;strokeColor=#2D7600;fontSize=14;fontColor=#ffffff;" value="Editar movimiento" vertex="1">
+          <mxGeometry height="70" width="240" x="600" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-eliminar" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#008a00;strokeColor=#005700;fontSize=14;fontColor=#ffffff;" value="Eliminar movimiento" vertex="1">
+          <mxGeometry height="70" width="240" x="600" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-filtrar" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fa6800;strokeColor=#C73500;fontSize=14;fontColor=#000000;" value="Filtrar por tipo" vertex="1">
+          <mxGeometry height="60" width="190" x="900" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-buscar" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fa6800;strokeColor=#C73500;fontSize=14;fontColor=#000000;" value="Buscar por texto" vertex="1">
+          <mxGeometry height="60" width="190" x="900" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-resumen" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a20025;strokeColor=#6F0000;fontSize=14;fontColor=#ffffff;" value="Ver resumen financiero" vertex="1">
+          <mxGeometry height="65" width="220" x="890" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-grafica" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a20025;strokeColor=#6F0000;fontSize=14;fontColor=#ffffff;" value="Ver gráfica comparativa" vertex="1">
+          <mxGeometry height="65" width="220" x="890" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-validar" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#6a00ff;strokeColor=#3700CC;fontSize=13;fontColor=#ffffff;" value="Validar datos de movimiento&#xa;(monto, fecha, tipo, categoría)" vertex="1">
+          <mxGeometry height="80" width="250" x="610" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-guardar" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d80073;strokeColor=#A50040;fontSize=13;fontColor=#ffffff;" value="Guardar cambios en archivo" vertex="1">
+          <mxGeometry height="65" width="220" x="890" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-user-reg" edge="1" parent="1" source="actor-user" style="endArrow=none;html=1;rounded=0;strokeWidth=2;" target="uc-registrar">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-user-login" edge="1" parent="1" source="actor-user" style="endArrow=none;html=1;rounded=0;strokeWidth=2;" target="uc-login">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-user-logout" edge="1" parent="1" source="actor-user" style="endArrow=none;html=1;rounded=0;strokeWidth=2;" target="uc-logout">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-user-hist" edge="1" parent="1" source="actor-user" style="endArrow=none;html=1;rounded=0;strokeWidth=2;" target="uc-historial">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-user-add" edge="1" parent="1" source="actor-user" style="endArrow=none;html=1;rounded=0;strokeWidth=2;" target="uc-agregar">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-user-edit" edge="1" parent="1" source="actor-user" style="endArrow=none;html=1;rounded=0;strokeWidth=2;" target="uc-editar">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-user-del" edge="1" parent="1" source="actor-user" style="endArrow=none;html=1;rounded=0;strokeWidth=2;" target="uc-eliminar">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-user-filter" edge="1" parent="1" source="actor-user" style="endArrow=none;html=1;rounded=0;strokeWidth=2;" target="uc-filtrar">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-user-search" edge="1" parent="1" source="actor-user" style="endArrow=none;html=1;rounded=0;strokeWidth=2;" target="uc-buscar">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-user-resumen" edge="1" parent="1" source="actor-user" style="endArrow=none;html=1;rounded=0;strokeWidth=2;" target="uc-resumen">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-user-grafica" edge="1" parent="1" source="actor-user" style="endArrow=none;html=1;rounded=0;strokeWidth=2;" target="uc-grafica">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc-add-val" edge="1" parent="1" source="uc-agregar" style="endArrow=open;dashed=1;html=1;rounded=0;fontSize=12;" target="uc-validar" value="&lt;&lt;include&gt;&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc-edit-val" edge="1" parent="1" source="uc-editar" style="endArrow=open;dashed=1;html=1;rounded=0;fontSize=12;" target="uc-validar" value="&lt;&lt;include&gt;&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc-add-save" edge="1" parent="1" source="uc-agregar" style="endArrow=open;dashed=1;html=1;rounded=0;fontSize=12;" target="uc-guardar" value="&lt;&lt;include&gt;&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc-edit-save" edge="1" parent="1" source="uc-editar" style="endArrow=open;dashed=1;html=1;rounded=0;fontSize=12;" target="uc-guardar" value="&lt;&lt;include&gt;&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc-del-save" edge="1" parent="1" source="uc-eliminar" style="endArrow=open;dashed=1;html=1;rounded=0;fontSize=12;" target="uc-guardar" value="&lt;&lt;include&gt;&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note-cu" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fa6800;strokeColor=#C73500;fontSize=13;fontColor=#000000;" value="Nota: filtrar y buscar no modifican datos; solo cambian qué movimientos se muestran en la tabla." vertex="1">
+          <mxGeometry height="70" width="420" x="302" y="700" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="uml-clases" name="UML de clases">
+    <mxGraphModel dx="1700" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title-uml" value="Diagrama UML de clases - Proyecto de Finanzas" style="text;html=1;strokeColor=none;fillColor=none;fontSize=22;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="360" y="20" width="850" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="pkg-modelo" value="Modelo / Dominio" style="swimlane;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;startSize=28;" vertex="1" parent="1">
+          <mxGeometry x="50" y="80" width="690" height="390" as="geometry" />
+        </mxCell>
+        <mxCell id="pkg-gestion" value="Gestión y validaciones" style="swimlane;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;startSize=28;" vertex="1" parent="1">
+          <mxGeometry x="780" y="80" width="730" height="390" as="geometry" />
+        </mxCell>
+        <mxCell id="pkg-swing" value="Interfaz Swing" style="swimlane;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;startSize=28;" vertex="1" parent="1">
+          <mxGeometry x="50" y="510" width="1460" height="410" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-transaccion" value="&lt;b&gt;&amp;lt;&amp;lt;abstract&amp;gt;&amp;gt; Transaccion&lt;/b&gt;&lt;hr&gt;- descripcion: String&lt;br&gt;- monto: double&lt;br&gt;- categoria: String&lt;br&gt;- fecha: String&lt;hr&gt;+ getTipo(): String&lt;br&gt;+ getDescripcion(): String&lt;br&gt;+ getMonto(): double&lt;br&gt;+ getCategoria(): String&lt;br&gt;+ getFecha(): String&lt;br&gt;+ toString(): String" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=left;spacing=8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="80" y="130" width="270" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-ingreso" value="&lt;b&gt;Ingreso&lt;/b&gt;&lt;hr&gt;+ getTipo(): String" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;spacing=8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="410" y="130" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-gasto" value="&lt;b&gt;Gasto&lt;/b&gt;&lt;hr&gt;+ getTipo(): String" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;align=left;spacing=8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="410" y="280" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-usuario" value="&lt;b&gt;Usuario&lt;/b&gt;&lt;hr&gt;- nombre: String&lt;br&gt;- email: String&lt;br&gt;- contrasena: String&lt;br&gt;- movimientos: List&amp;lt;Transaccion&amp;gt;&lt;hr&gt;+ agregarMovimiento(t)&lt;br&gt;+ calcularSaldo(): double&lt;br&gt;+ getMovimientos(): List&lt;br&gt;+ getNombre(): String&lt;br&gt;+ getEmail(): String" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;spacing=8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="80" y="560" width="270" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-gestor" value="&lt;b&gt;GestorUsuarios&lt;/b&gt;&lt;hr&gt;- usuarios: List&amp;lt;Usuario&amp;gt;&lt;br&gt;- DIR: String&lt;br&gt;- ARCHIVO: String&lt;hr&gt;+ registrar(u)&lt;br&gt;+ buscarPorEmail(email): Usuario&lt;br&gt;+ guardar()&lt;br&gt;- cargar(): List&amp;lt;Usuario&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;align=left;spacing=8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="820" y="130" width="300" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-validar" value="&lt;b&gt;ValidarMovimientos&lt;/b&gt;&lt;hr&gt;+ categoriasPorTipo(tipo): String[]&lt;br&gt;+ cargarCategorias(combo, tipo)&lt;br&gt;+ validarFecha(fecha): boolean&lt;br&gt;+ validarMonto(montoTxt): Double" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;spacing=8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1170" y="130" width="300" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-login" value="&lt;b&gt;LoginFrame&lt;/b&gt;&lt;hr&gt;- gestor: GestorUsuarios&lt;br&gt;- cardPanel: JPanel&lt;hr&gt;- construirLogin(): JPanel&lt;br&gt;- construirRegistro(): JPanel&lt;br&gt;- hacerLogin()&lt;br&gt;- hacerRegistro()" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=left;spacing=8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="410" y="560" width="250" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-main" value="&lt;b&gt;MainFrame&lt;/b&gt;&lt;hr&gt;- usuario: Usuario&lt;br&gt;- gestor: GestorUsuarios&lt;br&gt;- panelMovimientos&lt;br&gt;- panelAgregar&lt;br&gt;- panelResumen&lt;hr&gt;+ refrescar()&lt;br&gt;- construirHeader(): JPanel" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=left;spacing=8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="710" y="560" width="250" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-agregar" value="&lt;b&gt;AgregarPanel&lt;/b&gt;&lt;hr&gt;- cbTipo: JComboBox&lt;br&gt;- cbCategorias: JComboBox&lt;br&gt;- txtDesc: JTextField&lt;br&gt;- txtMonto: JTextField&lt;br&gt;- txtFecha: JTextField&lt;hr&gt;- guardar()&lt;br&gt;- limpiar()&lt;br&gt;- actualizarCategorias()" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;spacing=8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="550" width="240" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-movpanel" value="&lt;b&gt;MovimientosPanel&lt;/b&gt;&lt;hr&gt;- tabla: JTable&lt;br&gt;- modelo: DefaultTableModel&lt;br&gt;- cbFiltro: JComboBox&lt;br&gt;- txtBuscar: JTextField&lt;br&gt;- indicesMostrados: List&amp;lt;Integer&amp;gt;&lt;hr&gt;+ recargar()&lt;br&gt;+ eliminarSeleccionado()&lt;br&gt;+ editarSeleccionado()" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;spacing=8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="790" width="280" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-resumen" value="&lt;b&gt;ResumenPanel&lt;/b&gt;&lt;hr&gt;- lblIngresos: JLabel&lt;br&gt;- lblGastos: JLabel&lt;br&gt;- lblSaldo: JLabel&lt;br&gt;- lblCantidad: JLabel&lt;hr&gt;+ recargar()&lt;br&gt;- verGrafica()" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;spacing=8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1310" y="550" width="180" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-grafico" value="&lt;b&gt;GraficoUtil&lt;/b&gt;&lt;hr&gt;+ convertirAListaDouble(lista): List&amp;lt;Double&amp;gt;&lt;br&gt;+ mostrarGrafica(ingresos, gastos, etiquetas)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;align=left;spacing=8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1310" y="790" width="180" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-ing-trans" style="endArrow=block;endFill=0;html=1;rounded=0;strokeWidth=2;" edge="1" parent="1" source="cls-ingreso" target="cls-transaccion">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-gas-trans" style="endArrow=block;endFill=0;html=1;rounded=0;strokeWidth=2;" edge="1" parent="1" source="cls-gasto" target="cls-transaccion">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-user-trans" value="contiene 0..*" style="endArrow=diamondThin;endFill=1;html=1;rounded=0;strokeWidth=2;fontSize=12;" edge="1" parent="1" source="cls-usuario" target="cls-transaccion">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-gestor-user" value="gestiona" style="endArrow=open;html=1;rounded=0;strokeWidth=2;fontSize=12;" edge="1" parent="1" source="cls-gestor" target="cls-usuario">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-login-main" value="abre" style="endArrow=open;html=1;rounded=0;strokeWidth=2;fontSize=12;" edge="1" parent="1" source="cls-login" target="cls-main">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-main-user" value="usa" style="endArrow=open;html=1;rounded=0;strokeWidth=2;fontSize=12;" edge="1" parent="1" source="cls-main" target="cls-usuario">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-main-gestor" value="usa" style="endArrow=open;html=1;rounded=0;strokeWidth=2;fontSize=12;" edge="1" parent="1" source="cls-main" target="cls-gestor">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-main-agregar" value="contiene" style="endArrow=diamondThin;endFill=1;html=1;rounded=0;strokeWidth=2;fontSize=12;" edge="1" parent="1" source="cls-main" target="cls-agregar">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-main-mov" value="contiene" style="endArrow=diamondThin;endFill=1;html=1;rounded=0;strokeWidth=2;fontSize=12;" edge="1" parent="1" source="cls-main" target="cls-movpanel">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-main-resumen" value="contiene" style="endArrow=diamondThin;endFill=1;html=1;rounded=0;strokeWidth=2;fontSize=12;" edge="1" parent="1" source="cls-main" target="cls-resumen">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-agregar-validar" value="valida categorías/monto/fecha" style="endArrow=open;html=1;rounded=0;strokeWidth=2;fontSize=12;" edge="1" parent="1" source="cls-agregar" target="cls-validar">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-mov-validar" value="valida edición" style="endArrow=open;html=1;rounded=0;strokeWidth=2;fontSize=12;" edge="1" parent="1" source="cls-movpanel" target="cls-validar">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-res-graf" value="muestra gráfica" style="endArrow=open;html=1;rounded=0;strokeWidth=2;fontSize=12;" edge="1" parent="1" source="cls-resumen" target="cls-grafico">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

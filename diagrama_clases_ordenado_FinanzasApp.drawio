@@ -1,0 +1,174 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.1 Chrome/142.0.7444.265 Electron/39.8.0 Safari/537.36" version="29.6.1">
+  <diagram id="uml-clases-detallado" name="UML clases detallado">
+    <mxGraphModel dx="582" dy="423" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2200" pageHeight="1600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="titulo" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=22;fontStyle=1;align=center;" value="Diagrama UML de Clases — Sistema de Control de Finanzas" vertex="1">
+          <mxGeometry height="40" width="1800" x="160" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="nota" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;align=left;spacing=8;" value="Flechas con triángulo = herencia  |  Rombo lleno = composición  |  Rombo vacío = agregación  |  Línea punteada = dependencia" vertex="1">
+          <mxGeometry height="36" width="1800" x="160" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="transaccion" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacing=8;fontSize=12;" value="&lt;b&gt;&amp;lt;&amp;lt;abstract&amp;gt;&amp;gt; Transaccion&lt;/b&gt;&lt;hr&gt;- descripcion: String&lt;br&gt;- monto: double&lt;br&gt;- categoria: String&lt;br&gt;- fecha: String&lt;hr&gt;+ getTipo(): String&lt;br&gt;+ getDescripcion(): String&lt;br&gt;+ getMonto(): double&lt;br&gt;+ getCategoria(): String&lt;br&gt;+ getFecha(): String&lt;br&gt;+ toString(): String" vertex="1">
+          <mxGeometry height="240" width="270" x="160" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="ingreso" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacing=8;fontSize=12;" value="&lt;b&gt;Ingreso&lt;/b&gt;&lt;hr&gt;+ Ingreso(desc, monto, cat, fecha)&lt;br&gt;+ getTipo(): String" vertex="1">
+          <mxGeometry height="95" width="240" x="520" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="gasto" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacing=8;fontSize=12;" value="&lt;b&gt;Gasto&lt;/b&gt;&lt;hr&gt;+ Gasto(desc, monto, cat, fecha)&lt;br&gt;+ getTipo(): String" vertex="1">
+          <mxGeometry height="95" width="240" x="520" y="305" as="geometry" />
+        </mxCell>
+        <mxCell id="usuario" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacing=8;fontSize=12;" value="&lt;b&gt;Usuario&lt;/b&gt;&lt;hr&gt;- nombre: String&lt;br&gt;- email: String&lt;br&gt;- contrasena: String&lt;br&gt;- movimientos: List&amp;lt;Transaccion&amp;gt;&lt;hr&gt;+ agregarMovimiento(t: Transaccion)&lt;br&gt;+ calcularSaldo(): double&lt;br&gt;+ getMovimientos(): List&amp;lt;Transaccion&amp;gt;&lt;br&gt;+ getNombre(): String&lt;br&gt;+ getEmail(): String&lt;br&gt;+ getContrasena(): String" vertex="1">
+          <mxGeometry height="250" width="300" x="860" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="gestor" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacing=8;fontSize=12;" value="&lt;b&gt;GestorUsuarios&lt;/b&gt;&lt;hr&gt;- usuarios: List&amp;lt;Usuario&amp;gt;&lt;br&gt;- DIR: String&lt;br&gt;- ARCHIVO: String&lt;hr&gt;+ GestorUsuarios()&lt;br&gt;+ registrar(u: Usuario)&lt;br&gt;+ buscarPorEmail(email): Usuario&lt;br&gt;+ guardar()&lt;br&gt;- cargar(): List&amp;lt;Usuario&amp;gt;" vertex="1">
+          <mxGeometry height="220" width="290" x="1260" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="validar" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacing=8;fontSize=12;" value="&lt;b&gt;ValidarMovimientos&lt;/b&gt;&lt;hr&gt;+ categoriasPorTipo(tipo): String[]&lt;br&gt;+ cargarCategorias(combo, tipo)&lt;br&gt;+ validarFecha(fecha): boolean&lt;br&gt;+ validarMonto(montoTxt): Double&lt;hr&gt;&lt;i&gt;Clase auxiliar estática&lt;/i&gt;" vertex="1">
+          <mxGeometry height="145" width="290" x="1660" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="login" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacing=8;fontSize=12;" value="&lt;b&gt;LoginFrame&lt;/b&gt;&lt;hr&gt;- gestor: GestorUsuarios&lt;br&gt;- cardPanel: JPanel&lt;hr&gt;- construirLogin(): JPanel&lt;br&gt;- construirRegistro(): JPanel&lt;br&gt;- hacerLogin()&lt;br&gt;- hacerRegistro()" vertex="1">
+          <mxGeometry height="175" width="250" x="160" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="main" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacing=8;fontSize=12;" value="&lt;b&gt;MainFrame&lt;/b&gt;&lt;hr&gt;- usuario: Usuario&lt;br&gt;- gestor: GestorUsuarios&lt;br&gt;- panelMovimientos: MovimientosPanel&lt;br&gt;- panelAgregar: AgregarPanel&lt;br&gt;- panelResumen: ResumenPanel&lt;hr&gt;+ refrescar()&lt;br&gt;- construirHeader(): JPanel" vertex="1">
+          <mxGeometry height="215" width="290" x="520" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="agregar" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacing=8;fontSize=12;" value="&lt;b&gt;AgregarPanel&lt;/b&gt;&lt;hr&gt;- usuario: Usuario&lt;br&gt;- gestor: GestorUsuarios&lt;br&gt;- ventana: MainFrame&lt;br&gt;- cbTipo: JComboBox&lt;br&gt;- cbCategorias: JComboBox&lt;br&gt;- txtDesc / txtMonto / txtFecha&lt;hr&gt;- guardar()&lt;br&gt;- limpiar()&lt;br&gt;- actualizarCategorias()" vertex="1">
+          <mxGeometry height="235" width="280" x="920" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="movpanel" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacing=8;fontSize=12;" value="&lt;b&gt;MovimientosPanel&lt;/b&gt;&lt;hr&gt;- usuario: Usuario&lt;br&gt;- gestor: GestorUsuarios&lt;br&gt;- ventana: MainFrame&lt;br&gt;- tabla: JTable&lt;br&gt;- modelo: DefaultTableModel&lt;br&gt;- cbFiltro: JComboBox&lt;br&gt;- txtBuscar: JTextField&lt;br&gt;- indicesMostrados: List&amp;lt;Integer&amp;gt;&lt;hr&gt;+ recargar()&lt;br&gt;+ eliminarSeleccionado()&lt;br&gt;+ editarSeleccionado()" vertex="1">
+          <mxGeometry height="275" width="300" x="1310" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="resumen" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacing=8;fontSize=12;" value="&lt;b&gt;ResumenPanel&lt;/b&gt;&lt;hr&gt;- usuario: Usuario&lt;br&gt;- lblIngresos: JLabel&lt;br&gt;- lblGastos: JLabel&lt;br&gt;- lblSaldo: JLabel&lt;br&gt;- lblCantidad: JLabel&lt;hr&gt;+ recargar()&lt;br&gt;- verGrafica()" vertex="1">
+          <mxGeometry height="220" width="240" x="1720" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="grafico" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacing=8;fontSize=12;" value="&lt;b&gt;GraficoUtil&lt;/b&gt;&lt;hr&gt;+ convertirAListaDouble(lista): List&amp;lt;Double&amp;gt;&lt;br&gt;+ mostrarGrafica(ingresos, gastos, etiquetas)&lt;hr&gt;&lt;i&gt;Utilidad estática&lt;/i&gt;" vertex="1">
+          <mxGeometry height="125" width="240" x="1720" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="e-ing-trans" edge="1" parent="1" source="ingreso" style="endArrow=block;endFill=0;html=1;rounded=0;strokeWidth=2;fontSize=11;exitX=0;exitY=0.5;exitObject=ingreso;entryX=1;entryY=0.3;entryObject=transaccion;" target="transaccion" value="hereda">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-gas-trans" edge="1" parent="1" source="gasto" style="endArrow=block;endFill=0;html=1;rounded=0;strokeWidth=2;fontSize=11;exitX=0;exitY=0.5;exitObject=gasto;entryX=1;entryY=0.7;entryObject=transaccion;" target="transaccion" value="hereda">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-user-trans" edge="1" parent="1" source="usuario" style="endArrow=diamondThin;endFill=1;html=1;rounded=0;strokeWidth=2;fontSize=11;" target="transaccion" value="contiene movimientos">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mult-user-1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=12;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="20" x="838" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="mult-trans-many" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=12;fontStyle=1;" value="0..*" vertex="1">
+          <mxGeometry height="20" width="40" x="432" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="e-gestor-user" edge="1" parent="1" source="gestor" style="endArrow=diamondThin;endFill=0;html=1;rounded=0;strokeWidth=2;fontSize=11;" target="usuario" value="administra / persiste">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mult-gestor-1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=12;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="20" x="1238" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="mult-user-many" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=12;fontStyle=1;" value="0..*" vertex="1">
+          <mxGeometry height="20" width="40" x="1162" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="e-login-gestor" edge="1" parent="1" source="login" style="endArrow=open;html=1;rounded=0;strokeWidth=2;fontSize=11;dashed=1;" target="gestor" value="usa 1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="285" y="510" />
+              <mxPoint x="1405" y="510" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-login-main" edge="1" parent="1" source="login" style="endArrow=open;html=1;rounded=0;strokeWidth=2;fontSize=11;" target="main" value="crea al iniciar sesión">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-main-user" edge="1" parent="1" source="main" style="endArrow=open;html=1;rounded=0;strokeWidth=2;fontSize=11;" target="usuario" value="sesión actual">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="665" y="520" />
+              <mxPoint x="1010" y="520" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-main-gestor" edge="1" parent="1" source="main" style="endArrow=open;html=1;rounded=0;strokeWidth=2;fontSize=11;dashed=1;" target="gestor" value="usa 1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="665" y="500" />
+              <mxPoint x="1405" y="500" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-main-agregar" edge="1" parent="1" source="main" style="endArrow=diamondThin;endFill=1;html=1;rounded=0;strokeWidth=2;fontSize=11;" target="agregar" value="1 contiene 1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-main-mov" edge="1" parent="1" source="main" style="endArrow=diamondThin;endFill=1;html=1;rounded=0;strokeWidth=2;fontSize=11;" target="movpanel" value="1 contiene 1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-main-resumen" edge="1" parent="1" source="main" style="endArrow=diamondThin;endFill=1;html=1;rounded=0;strokeWidth=2;fontSize=11;" target="resumen" value="1 contiene 1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-agregar-user" edge="1" parent="1" source="agregar" style="endArrow=open;html=1;rounded=0;strokeWidth=2;fontSize=11;" target="usuario" value="modifica 1 usuario">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1060" y="530" />
+              <mxPoint x="1010" y="530" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-mov-user" edge="1" parent="1" source="movpanel" style="endArrow=open;html=1;rounded=0;strokeWidth=2;fontSize=11;" target="usuario" value="edita / elimina movimientos">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1460" y="540" />
+              <mxPoint x="1010" y="540" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-res-user" edge="1" parent="1" source="resumen" style="endArrow=open;html=1;rounded=0;strokeWidth=2;fontSize=11;" target="usuario" value="lee movimientos">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1840" y="550" />
+              <mxPoint x="1010" y="550" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-agregar-validar" edge="1" parent="1" source="agregar" style="endArrow=open;dashed=1;html=1;rounded=0;strokeWidth=2;fontSize=11;" target="validar" value="depende de">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1060" y="480" />
+              <mxPoint x="1805" y="480" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-mov-validar" edge="1" parent="1" source="movpanel" style="endArrow=open;dashed=1;html=1;rounded=0;strokeWidth=2;fontSize=11;" target="validar" value="depende de">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1460" y="470" />
+              <mxPoint x="1805" y="470" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-agregar-crea" edge="1" parent="1" source="agregar" style="endArrow=open;dashed=1;html=1;rounded=0;strokeWidth=2;fontSize=11;" target="transaccion" value="crea Gasto / Ingreso">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1060" y="460" />
+              <mxPoint x="295" y="460" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-mov-crea" edge="1" parent="1" source="movpanel" style="endArrow=open;dashed=1;html=1;rounded=0;strokeWidth=2;fontSize=11;" target="transaccion" value="reemplaza al editar">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1460" y="450" />
+              <mxPoint x="295" y="450" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-res-grafico" edge="1" parent="1" source="resumen" style="endArrow=open;dashed=1;html=1;rounded=0;strokeWidth=2;fontSize=11;" target="grafico" value="usa">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="leyenda" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacing=10;fontSize=12;" value="&lt;b&gt;Leyenda POO&lt;/b&gt;&lt;br&gt;Herencia: Ingreso y Gasto especializan Transaccion.&lt;br&gt;Composición: MainFrame contiene sus paneles; Usuario contiene sus movimientos.&lt;br&gt;Agregación: GestorUsuarios administra una colección de usuarios.&lt;br&gt;Dependencia: los paneles usan ValidarMovimientos y GraficoUtil como auxiliares." vertex="1">
+          <mxGeometry height="90" width="900" x="160" y="1050" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
